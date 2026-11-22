@@ -11,6 +11,7 @@ import io.github.soccyuwu.pregxxy.casting.mishaps.MishapCantNurture
 import net.minecraft.server.level.ServerLevel
 import net.minecraft.sounds.SoundEvents
 import net.minecraft.world.entity.AgeableMob
+import net.minecraft.world.entity.Entity
 import net.minecraft.world.entity.EntityType
 import net.minecraft.world.entity.Mob
 import net.minecraft.world.entity.MobSpawnType
@@ -30,7 +31,7 @@ object OpNurture : SpellAction {
         return SpellAction.Result(
             Spell(target),
             2 * MediaConstants.DUST_UNIT,
-            listOf(ParticleSpray.cloud(target.position().add(0.0, target.eyeHeight / 2.0, 0.0), 1.0))
+            listOf(ParticleSpray.cloud(target.position().add(0.0, (target as Entity).eyeHeight / 2.0, 0.0), 1.0))
         )
     }
 
