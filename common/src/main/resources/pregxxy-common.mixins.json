@@ -6,6 +6,7 @@
   "client": [
   ],
   "mixins": [
+    "accessor.TadpoleAccessor"
   ],
   "injectors": {
     "defaultRequire": 1
