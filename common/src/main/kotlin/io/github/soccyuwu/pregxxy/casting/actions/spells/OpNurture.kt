@@ -8,7 +8,6 @@ import at.petrak.hexcasting.api.casting.getEntity
 import at.petrak.hexcasting.api.casting.iota.Iota
 import at.petrak.hexcasting.api.misc.MediaConstants
 import io.github.soccyuwu.pregxxy.casting.mishaps.MishapCantNurture
-import net.minecraft.server.level.ServerLevel
 import net.minecraft.sounds.SoundEvents
 import net.minecraft.world.entity.AgeableMob
 import net.minecraft.world.entity.Entity
@@ -29,7 +28,7 @@ object OpNurture : SpellAction {
         }
 
         return SpellAction.Result(
-            Spell(target),
+            Spell(target as Mob),
             2 * MediaConstants.DUST_UNIT,
             listOf(ParticleSpray.cloud(target.position().add(0.0, (target as Entity).eyeHeight / 2.0, 0.0), 1.0))
         )
@@ -62,7 +61,7 @@ object OpNurture : SpellAction {
             } else if(target is AgeableMob) {
                 target.ageUp(AgeableMob.getSpeedUpSecondsWhenFeeding(-target.age), true)
             } else {
-                throw RuntimeException("Never gonna give you up, never gonna let you down. Never gonna run around and, desert you.");
+                throw RuntimeException("Never gonna give you up, never gonna let you down. Never gonna run around and, desert you.")
             }
         }
     }

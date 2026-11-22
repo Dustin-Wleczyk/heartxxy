@@ -6,12 +6,6 @@ architectury {
     common("fabric", "forge")
 }
 
-loom {
-    mixin {
-        defaultRefmapName = "pregxxy-common-refmap.json"
-    }
-}
-
 dependencies {
     implementation(libs.kotlin.stdlib)
     implementation(kotlin("reflect"))

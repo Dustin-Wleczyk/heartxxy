@@ -7,5 +7,5 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 @Mixin(Tadpole.class)
 public interface TadpoleAccessor {
     @Accessor("age")
-    int pregxxy$getAge();
+    int pregxxy_getAge();
 }

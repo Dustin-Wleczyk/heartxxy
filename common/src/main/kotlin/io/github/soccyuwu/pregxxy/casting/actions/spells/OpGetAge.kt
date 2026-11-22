@@ -22,7 +22,7 @@ object OpGetAge : ConstMediaAction {
             }
 
             is Tadpole -> {
-                (ent as TadpoleAccessor).`pregxxy$getAge`().asActionResult;
+                (ent as TadpoleAccessor).pregxxy_getAge().asActionResult
             }
 
             else -> {
