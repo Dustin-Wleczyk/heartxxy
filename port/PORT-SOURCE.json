@@ -1,0 +1,17 @@
+{
+  "upstream": "https://github.com/SoccPuppet/heartxxy.git",
+  "pinned_revision": "dd258c7fa30e98899153d5c5dba551832ca73e36",
+  "original_notice_files": {
+    "LICENSE": "9c88d573511608b74786e4380f91722d6544d4e463d767b707e02aed754d2fa6"
+  },
+  "target": {
+    "minecraft": "26.3",
+    "neoforge": "26.3.0.98",
+    "java": 25
+  },
+  "reference_rc3_jar": "heartxxy-0.4.67+26.3.1.dev.sha256-dcb9a0d60f37.jar",
+  "reference_rc3_sha256": "dcb9a0d60f37a94e93518578a0055f5998344f848b5d98fc02c2a57c7523125a",
+  "upstream_author_attribution": "SoccyUwU (2025)",
+  "locked_input_manifest": "dependency-lock.json",
+  "additional_packaged_notices": []
+}

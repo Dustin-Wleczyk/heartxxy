@@ -1,0 +1,44 @@
+{
+  "category": "hexcasting:patterns/great_spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:golden_carrot"
+  },
+  "id": "hexcasting:patterns/great_spells/heartxxy_patterns/spells/greater_breed_loc",
+  "name": "pregxxy.book.patterns.spells.super_pregxxy.name",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "pregxxy:greater_pregxxy",
+      "input": "guide.heartxxy.patterns.spells.greater_breed_loc.0.input",
+      "op_id": "pregxxy:greater_pregxxy",
+      "output": "",
+      "text": "guide.heartxxy.patterns.spells.greater_breed_loc.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.heartxxy.patterns.spells.greater_breed_loc.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    }
+  ],
+  "sort_number": 0,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

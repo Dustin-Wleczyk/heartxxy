@@ -1,0 +1,13 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="heartxxy_acceptance"
+version="1"
+displayName="Disposable Heartxxy Acceptance Fixture"
+[[dependencies.heartxxy_acceptance]]
+modId="pregxxy"
+type="required"
+versionRange="[0.4.67,)"
+ordering="AFTER"
+side="BOTH"

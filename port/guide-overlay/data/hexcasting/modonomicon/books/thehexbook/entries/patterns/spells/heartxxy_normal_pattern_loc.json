@@ -1,0 +1,70 @@
+{
+  "category": "hexcasting:patterns/spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": false,
+  "icon": {
+    "id": "minecraft:carrot"
+  },
+  "id": "hexcasting:patterns/spells/heartxxy_normal_pattern_loc",
+  "name": "pregxxy.book.patterns.spells.pregxxy.name",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "pregxxy:pregxxy",
+      "input": "guide.heartxxy.patterns.spells.normal_pattern_loc.0.input",
+      "op_id": "pregxxy:pregxxy",
+      "output": "",
+      "text": "guide.heartxxy.patterns.spells.normal_pattern_loc.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "text": "guide.heartxxy.patterns.spells.normal_pattern_loc.1.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "pregxxy:nurture",
+      "input": "guide.heartxxy.patterns.spells.normal_pattern_loc.2.input",
+      "op_id": "pregxxy:nurture",
+      "output": "",
+      "text": "guide.heartxxy.patterns.spells.normal_pattern_loc.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "pregxxy:get_age",
+      "input": "guide.heartxxy.patterns.spells.normal_pattern_loc.3.input",
+      "op_id": "pregxxy:get_age",
+      "output": "guide.heartxxy.patterns.spells.normal_pattern_loc.3.output",
+      "text": "guide.heartxxy.patterns.spells.normal_pattern_loc.3.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 0,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}
