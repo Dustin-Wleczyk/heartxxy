@@ -10,7 +10,7 @@ description='''Breeding, nurturing, and life manipulation spells. NeoForge migra
 [[dependencies.pregxxy]]
 modId="neoforge"
 type="required"
-versionRange="[26.3.0.98]"
+versionRange="[26.3.0.98,26.3.0.102]"
 ordering="NONE"
 side="BOTH"
 [[dependencies.pregxxy]]

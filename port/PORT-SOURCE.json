@@ -9,6 +9,7 @@
     "neoforge": "26.3.0.98",
     "java": 25
   },
+  "neoforge_compatibility": "[26.3.0.98,26.3.0.102]",
   "reference_rc3_jar": "heartxxy-0.4.67+26.3.1.dev.sha256-dcb9a0d60f37.jar",
   "reference_rc3_sha256": "dcb9a0d60f37a94e93518578a0055f5998344f848b5d98fc02c2a57c7523125a",
   "upstream_author_attribution": "SoccyUwU (2025)",
