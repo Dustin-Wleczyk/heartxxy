@@ -12,7 +12,7 @@ object OpGetAge : ConstMediaAction {
     override val argc = 1
 
     override fun execute(args: List<Iota>, env: CastingEnvironment): List<Iota> {
-        val ent = args.getEntity(0, argc)
+        val ent = args.getEntity(env.world, 0, argc)
         env.assertEntityInRange(ent)
         return if (ent is AgeableMob){
             ent.age.asActionResult

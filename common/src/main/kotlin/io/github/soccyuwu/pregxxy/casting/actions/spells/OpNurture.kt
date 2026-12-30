@@ -14,7 +14,7 @@ object OpNurture : SpellAction {
     override val argc = 1
 
     override fun execute(args: List<Iota>, env: CastingEnvironment): SpellAction.Result {
-        val target = args.getEntity(0, argc)
+        val target = args.getEntity(env.world, 0, argc)
         env.assertEntityInRange(target)
         if(target !is AgeableMob){
             throw MishapCantNurture(target)
